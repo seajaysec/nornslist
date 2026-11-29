@@ -880,7 +880,7 @@
   "tried_recently": false
  },
  "mattbx/grey-area": {
-  "checked": "2026-11-28",
+  "checked": "2026-11-29",
   "tried_recently": true
  },
  "maxbecq/mx.samples.maxbecq": {
@@ -964,7 +964,7 @@
   "tried_recently": true
  },
  "nolliegray/arpiii": {
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "tried_recently": true
  },
  "nolliegray/flipiii": {
@@ -972,7 +972,7 @@
   "tried_recently": true
  },
  "nolliegray/loopiii": {
-  "checked": "2026-11-26",
+  "checked": "2026-11-29",
   "tried_recently": true
  },
  "nolliegray/muses": {
@@ -980,7 +980,7 @@
   "tried_recently": true
  },
  "nolliegray/stepiii": {
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "tried_recently": true
  },
  "nolliegray/tropiii": {
@@ -1921,6 +1921,10 @@
  },
  "unluogomoderatamentesicuro/jetvox": {
   "checked": "2026-11-21",
+  "tried_recently": true
+ },
+ "unluogomoderatamentesicuro/magnetic_field": {
+  "checked": "2026-11-29",
   "tried_recently": true
  },
  "unluogomoderatamentesicuro/micelio": {
