@@ -60,7 +60,7 @@
   "tried_recently": true
  },
  "aidanreilly/nb_wavetables": {
-  "checked": "2026-11-04",
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "aidanreilly/ortho": {
@@ -80,7 +80,7 @@
   "tried_recently": true
  },
  "alejo-end/four": {
-  "checked": "2026-11-28",
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "andr-ew/arqueggiator": {
@@ -328,7 +328,7 @@
   "tried_recently": false
  },
  "danielrigler/grains": {
-  "checked": "2026-11-25",
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "danielrigler/hands": {
@@ -1136,7 +1136,7 @@
   "tried_recently": false
  },
  "p3r7/argen": {
-  "checked": "2026-11-28",
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "p3r7/gridkeys": {
@@ -1833,6 +1833,10 @@
  },
  "synthi/ltra": {
   "checked": "2026-11-23",
+  "tried_recently": true
+ },
+ "synthi/mftarc": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "synthi/ncoco": {
