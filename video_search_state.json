@@ -83,12 +83,20 @@
   "checked": "2026-11-30",
   "tried_recently": true
  },
+ "ambalek/autumn": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "andr-ew/arqueggiator": {
   "checked": "2026-11-23",
   "tried_recently": true
  },
  "andr-ew/cartographer": {
   "checked": "2026-11-16",
+  "tried_recently": true
+ },
+ "andr-ew/crops": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "andr-ew/eggs": {
@@ -135,6 +143,10 @@
   "checked": "2026-10-12",
   "tried_recently": false
  },
+ "andr-ew/supercut": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "andr-ew/wrms": {
   "checked": "2026-06-27",
   "tried_recently": false
@@ -163,12 +175,20 @@
   "checked": "2026-09-07",
   "tried_recently": false
  },
+ "audionerd/acid": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "audiowanderer/ball-o-rama": {
   "checked": "2026-11-23",
   "tried_recently": true
  },
  "audiowanderer/ball-o-rama-twins": {
   "checked": "2026-11-23",
+  "tried_recently": true
+ },
+ "audiowanderer/feral-feedback": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "beatrossmy/superbrain": {
@@ -196,8 +216,8 @@
   "tried_recently": false
  },
  "bobodrone/i-am-not-bore": {
-  "checked": "2026-10-05",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "bobodrone/illfanas": {
   "checked": "2026-07-19",
@@ -213,6 +233,10 @@
  },
  "cachilders/lemniscate": {
   "checked": "2026-11-16",
+  "tried_recently": true
+ },
+ "cachilders/qfwfq": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "carlosedp/fx_miugens": {
@@ -234,6 +258,10 @@
  "carlosedp/terrarium": {
   "checked": "2026-10-20",
   "tried_recently": false
+ },
+ "catfact/clockcut": {
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "catfact/drumf": {
   "checked": "2026-11-23",
@@ -263,6 +291,10 @@
   "checked": "2026-07-06",
   "tried_recently": false
  },
+ "cfdrake/grendy": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "cfdrake/mouse": {
   "checked": "2026-11-01",
   "tried_recently": false
@@ -273,6 +305,10 @@
  },
  "cfdrake/shnth": {
   "checked": "2026-11-09",
+  "tried_recently": true
+ },
+ "cfdrake/stack": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "cfdrake/twine": {
@@ -303,8 +339,20 @@
   "checked": "2026-10-14",
   "tried_recently": false
  },
+ "chrislo/thunk": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
+ "corygrunk/around": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "corygrunk/awake_crow": {
   "checked": "2026-11-16",
+  "tried_recently": true
+ },
+ "crimclark/animator": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "crimclark/timeparty": {
@@ -339,6 +387,10 @@
   "checked": "2026-11-01",
   "tried_recently": false
  },
+ "dansimco/amotion": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "dansimco/meadowphysics": {
   "checked": "2026-11-09",
   "tried_recently": true
@@ -363,9 +415,13 @@
   "checked": "2026-11-23",
   "tried_recently": true
  },
+ "deeg-deeg-deeg/gfx-seq": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "desioart/sath-lemon": {
-  "checked": "2026-09-03",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "desioart/sath_haze": {
   "checked": "2026-09-03",
@@ -399,12 +455,20 @@
   "checked": "2026-11-02",
   "tried_recently": true
  },
+ "dstroud/combiner": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "dstroud/dreamsequence": {
   "checked": "2026-11-01",
   "tried_recently": false
  },
  "dstroud/dreamsequence_dev": {
   "checked": "2026-11-23",
+  "tried_recently": true
+ },
+ "dzautner/lost-futures": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "ecforrestoakland/norns-dev": {
@@ -427,6 +491,10 @@
   "checked": "2026-11-16",
   "tried_recently": true
  },
+ "eethann/bitwise": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "eethann/orca-norns": {
   "checked": "2026-11-23",
   "tried_recently": true
@@ -440,8 +508,8 @@
   "tried_recently": false
  },
  "evnoj/3u-patch-companion": {
-  "checked": "2026-08-05",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "evnoj/7u-patch-companion": {
   "checked": "2026-10-19",
@@ -461,6 +529,10 @@
  },
  "evnoj/orison": {
   "checked": "2026-11-02",
+  "tried_recently": true
+ },
+ "filipforsstrom/delar": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "foundsoundsmm/canopy": {
@@ -507,6 +579,10 @@
   "checked": "2026-09-28",
   "tried_recently": false
  },
+ "ghosthvck/homepanel": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "giovannilami/anima": {
   "checked": "2026-11-17",
   "tried_recently": true
@@ -544,8 +620,8 @@
   "tried_recently": true
  },
  "groundforms/agnes": {
-  "checked": "2026-07-24",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "groundforms/audrey": {
   "checked": "2026-08-07",
@@ -584,11 +660,15 @@
   "tried_recently": false
  },
  "insectstheory/magnetic-echo": {
-  "checked": "2026-10-09",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "insectstheory/snow": {
   "checked": "2026-11-23",
+  "tried_recently": true
+ },
+ "itsyourbedtime/console": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "itsyourbedtime/fugu": {
@@ -611,8 +691,16 @@
   "checked": "2026-11-01",
   "tried_recently": false
  },
+ "itwasalienz/loki": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "jaseknighter/clipper": {
   "checked": "2026-11-09",
+  "tried_recently": true
+ },
+ "jaseknighter/fcm2dcorpus": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "jaseknighter/flora": {
@@ -635,6 +723,10 @@
   "checked": "2026-11-02",
   "tried_recently": true
  },
+ "jaseknighter/pset_seq": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "jaseknighter/splnkr": {
   "checked": "2026-11-02",
   "tried_recently": true
@@ -645,6 +737,10 @@
  },
  "jlmitch5/m18s": {
   "checked": "2026-11-16",
+  "tried_recently": true
+ },
+ "johnmatter/ising": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "jstefani/coolwave": {
@@ -771,8 +867,16 @@
   "checked": "2026-10-29",
   "tried_recently": false
  },
+ "laderast/samthree": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "laserpirate/sonar": {
   "checked": "2026-11-11",
+  "tried_recently": true
+ },
+ "leontoddjohnson/moments": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "leontoddjohnson/movements": {
@@ -875,12 +979,28 @@
   "checked": "2026-11-09",
   "tried_recently": true
  },
+ "massdiesel3-bit/lost_tape": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "mattb/beets": {
   "checked": "2026-11-01",
   "tried_recently": false
  },
+ "mattbx/audrey": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "mattbx/grey-area": {
   "checked": "2026-11-29",
+  "tried_recently": true
+ },
+ "mattbx/rotere": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
+ "mattholamieux/matts_kinesis": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "maxbecq/mx.samples.maxbecq": {
@@ -897,6 +1017,10 @@
  },
  "mhetrick/easygrain": {
   "checked": "2026-11-16",
+  "tried_recently": true
+ },
+ "mhetrick/gemini": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "midouest/bitebeet": {
@@ -919,9 +1043,13 @@
   "checked": "2026-11-09",
   "tried_recently": true
  },
+ "mimetaur/streams": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "minimalresonancefold/muta": {
-  "checked": "2026-10-08",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "moncalamari/airclkr": {
   "checked": "2026-07-24",
@@ -933,6 +1061,14 @@
  },
  "monome/meadowphysics-seamstress": {
   "checked": "2026-11-23",
+  "tried_recently": true
+ },
+ "monome/norns-example-mod": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
+ "monome/norns-studies": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "mrglennjones/midarto": {
@@ -1059,12 +1195,28 @@
   "checked": "2026-11-23",
   "tried_recently": true
  },
+ "nzimas/d-xtd": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
+ "nzimas/elle": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "nzimas/floodplains": {
   "checked": "2026-11-09",
   "tried_recently": true
  },
+ "nzimas/floodzone": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "nzimas/lothario": {
   "checked": "2026-11-23",
+  "tried_recently": true
+ },
+ "nzimas/thrine": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "okyeron/game-emulators": {
@@ -1141,6 +1293,10 @@
  },
  "p3r7/gridkeys": {
   "checked": "2026-11-02",
+  "tried_recently": true
+ },
+ "p3r7/hid-monitor": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "p3r7/jftu": {
@@ -1224,8 +1380,8 @@
   "tried_recently": false
  },
  "quixotic7/griii": {
-  "checked": "2026-08-14",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "quixotic7/iii_mod": {
   "checked": "2026-11-09",
@@ -1247,6 +1403,10 @@
   "checked": "2026-11-02",
   "tried_recently": true
  },
+ "rehresman/64-harmony": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "rizqadeeb38-dev/rebelwar_ui": {
   "checked": "2026-11-03",
   "tried_recently": true
@@ -1265,6 +1425,10 @@
  },
  "robbielyman/waver": {
   "checked": "2026-11-02",
+  "tried_recently": true
+ },
+ "robmckinnon/pitfalls": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "roge-rm/acidulous-norns": {
@@ -1543,6 +1707,10 @@
   "checked": "2026-11-09",
   "tried_recently": true
  },
+ "schollz/warmreload": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "schollz/wobblewobble": {
   "checked": "2026-11-01",
   "tried_recently": false
@@ -1558,6 +1726,10 @@
  "sdorsett/midi-lfo": {
   "checked": "2026-07-27",
   "tried_recently": false
+ },
+ "seajaysec/crocus": {
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "seajaysec/ingenue": {
   "checked": "2026-11-23",
@@ -1585,6 +1757,10 @@
  },
  "sixolet/borgue": {
   "checked": "2026-11-23",
+  "tried_recently": true
+ },
+ "sixolet/crowkit": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "sixolet/doubledecker": {
@@ -1619,12 +1795,20 @@
   "checked": "2026-11-02",
   "tried_recently": true
  },
+ "sixolet/nb_ansible": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "sixolet/nb_crow": {
   "checked": "2026-11-09",
   "tried_recently": true
  },
  "sixolet/nb_jf": {
   "checked": "2026-11-16",
+  "tried_recently": true
+ },
+ "sixolet/nb_wsyn": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "sixolet/nbin": {
@@ -1664,16 +1848,20 @@
   "tried_recently": true
  },
  "sonocircuit/fx_koro": {
-  "checked": "2026-10-23",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "sonocircuit/fx_pete": {
   "checked": "2026-10-22",
   "tried_recently": false
  },
  "sonocircuit/fx_rele": {
-  "checked": "2026-10-23",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
+ "sonocircuit/fx_shimmer": {
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "sonocircuit/justharmonicon": {
   "checked": "2026-11-01",
@@ -1760,24 +1948,24 @@
   "tried_recently": true
  },
  "sumik-svg/ambient_organism": {
-  "checked": "2026-07-25",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "sumik-svg/bitstep": {
   "checked": "2026-11-24",
   "tried_recently": true
  },
  "sumik-svg/buclarp": {
-  "checked": "2026-09-21",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "sumik-svg/furiko": {
   "checked": "2026-11-16",
   "tried_recently": true
  },
  "sumik-svg/geo_poly": {
-  "checked": "2026-08-10",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "sumik-svg/glitchchop": {
   "checked": "2026-11-17",
@@ -1823,6 +2011,10 @@
   "checked": "2026-11-02",
   "tried_recently": true
  },
+ "synthetiv/landforms": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "synthi/audrey": {
   "checked": "2026-07-26",
   "tried_recently": false
@@ -1853,6 +2045,10 @@
  },
  "tai-studio/lissadron": {
   "checked": "2026-11-23",
+  "tried_recently": true
+ },
+ "tapecanvas/internet-radio": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "tehn/isms": {
@@ -1891,12 +2087,24 @@
   "checked": "2026-11-16",
   "tried_recently": true
  },
+ "totoetlititi/connecto": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "tsgplus100/norns-": {
   "checked": "2026-10-30",
   "tried_recently": false
  },
  "tuesdaynightmachines/nmmelodymagic": {
   "checked": "2026-11-09",
+  "tried_recently": true
+ },
+ "tuesdaynightmachines/nmquadrodubber": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
+ "tuesdaynightmachines/nmrain": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "tuesdaynightmachines/nmsmartypants": {
@@ -1991,6 +2199,10 @@
   "checked": "2026-11-02",
   "tried_recently": true
  },
+ "vehka/sines-fxsends": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "vehka/speech": {
   "checked": "2026-11-16",
   "tried_recently": true
@@ -2004,8 +2216,8 @@
   "tried_recently": false
  },
  "vrcvs/neve": {
-  "checked": "2026-10-09",
-  "tried_recently": false
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "wangpy/toga": {
   "checked": "2026-11-23",
@@ -2051,6 +2263,10 @@
   "checked": "2026-11-09",
   "tried_recently": true
  },
+ "williamthazard/scryingstone": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "williamthazard/shnthsalslied": {
   "checked": "2026-11-09",
   "tried_recently": true
@@ -2091,8 +2307,16 @@
   "checked": "2026-11-23",
   "tried_recently": true
  },
+ "xmacex/midikit": {
+  "checked": "2026-11-30",
+  "tried_recently": true
+ },
  "xmacex/nts1-companion": {
   "checked": "2026-11-23",
+  "tried_recently": true
+ },
+ "xmacex/scanline": {
+  "checked": "2026-11-30",
   "tried_recently": true
  },
  "xmacex/serialism": {
@@ -2106,6 +2330,10 @@
  "yams7457/colorwheel": {
   "checked": "2026-06-27",
   "tried_recently": false
+ },
+ "yams7457/colorwheel-stable": {
+  "checked": "2026-11-30",
+  "tried_recently": true
  },
  "yams7457/erasmus": {
   "checked": "2026-11-02",

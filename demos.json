@@ -71,6 +71,14 @@
   "checked": "2026-06-27",
   "demo": "https://www.youtube.com/watch?v=Cc2ZtBWfH3k"
  },
+ "audionerd/acid": {
+  "checked": "2026-11-30",
+  "demo": "https://www.youtube.com/watch?v=xAuJ38hCPvs"
+ },
+ "audiowanderer/feral-feedback": {
+  "checked": "2026-11-30",
+  "demo": "https://www.youtube.com/watch?v=dfoOcbflFI4"
+ },
  "awwaiid/repl-looper": {
   "checked": "2026-06-27",
   "demo": "https://www.youtube.com/watch?v=FPE5DOlScIY"
@@ -98,6 +106,10 @@
  "cachilders/esper": {
   "checked": "2026-06-27",
   "demo": "https://www.youtube.com/watch?v=dswKyUUhKMI"
+ },
+ "cachilders/qfwfq": {
+  "checked": "2026-11-30",
+  "demo": "https://www.youtube.com/watch?v=JbNxznmMTfk"
  },
  "carlosedp/terrarium": {
   "checked": "2026-10-20",
@@ -127,6 +139,10 @@
   "checked": "2026-07-06",
   "demo": "https://www.youtube.com/watch?v=8Qwrdf0mRl8"
  },
+ "cfdrake/grendy": {
+  "checked": "2026-11-30",
+  "demo": "https://www.youtube.com/watch?v=YLYXgIMyVuQ"
+ },
  "cfdrake/kollide": {
   "checked": "2026-06-27",
   "demo": "https://www.youtube.com/watch?v=MxSnN6wv9QA"
@@ -142,6 +158,10 @@
  "cfdrake/twine": {
   "checked": "2026-11-09",
   "demo": "https://www.youtube.com/watch?v=hzFiChYH-fY"
+ },
+ "corygrunk/around": {
+  "checked": "2026-11-30",
+  "demo": "https://www.youtube.com/watch?v=3cvGZqBzMBc"
  },
  "danielrigler/twins": {
   "checked": "2026-06-28",
@@ -206,6 +226,10 @@
  "etsuko-fm/eterna": {
   "checked": "2026-11-01",
   "demo": "https://www.youtube.com/watch?v=7hsBs4fwP8o"
+ },
+ "filipforsstrom/delar": {
+  "checked": "2026-11-30",
+  "demo": "https://www.youtube.com/watch?v=f790xR9Q2Q8"
  },
  "fivedollarman/bidiwave": {
   "checked": "2026-06-27",
@@ -290,6 +314,10 @@
  "itsyourbedtime/takt": {
   "checked": "2026-11-01",
   "demo": "https://www.youtube.com/watch?v=-Bn6Fv88e00"
+ },
+ "itwasalienz/loki": {
+  "checked": "2026-11-30",
+  "demo": "https://www.youtube.com/watch?v=Ra_99Q4K5rA"
  },
  "jakecarter/circles": {
   "checked": "2026-06-27",
@@ -431,6 +459,10 @@
   "checked": "2026-11-16",
   "demo": "https://www.youtube.com/watch?v=4S1JgGaibV8"
  },
+ "mhetrick/gemini": {
+  "checked": "2026-11-30",
+  "demo": "https://www.youtube.com/watch?v=ViiNZCK-_VY"
+ },
  "miker2049/midigrid": {
   "checked": "2026-11-23",
   "demo": "https://www.youtube.com/watch?v=QOzXk-xrol8"
@@ -566,6 +598,10 @@
  "robmckinnon/molecular": {
   "checked": "2026-06-27",
   "demo": "https://www.youtube.com/watch?v=3Z8CuAC_-bg"
+ },
+ "robmckinnon/pitfalls": {
+  "checked": "2026-11-30",
+  "demo": "https://vimeo.com/645739404"
  },
  "roiyaru-bokujin/duatone": {
   "checked": "2026-10-02",
@@ -830,6 +866,10 @@
  "williamthazard/schicksalslied": {
   "checked": "2026-11-01",
   "demo": "https://www.youtube.com/watch?v=S1aKwR3Spus"
+ },
+ "williamthazard/scryingstone": {
+  "checked": "2026-11-30",
+  "demo": "https://www.youtube.com/watch?v=_go_5QtmvL8"
  },
  "williamthazard/shnthsalslied": {
   "checked": "2026-11-09",
