@@ -80,7 +80,7 @@
   "tried_recently": true
  },
  "alejo-end/four": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-02",
   "tried_recently": true
  },
  "ambalek/autumn": {
@@ -220,8 +220,8 @@
   "tried_recently": true
  },
  "bobodrone/illfanas": {
-  "checked": "2026-07-19",
-  "tried_recently": false
+  "checked": "2026-12-02",
+  "tried_recently": true
  },
  "boorch/dronage-norns": {
   "checked": "2026-07-19",
@@ -2127,12 +2127,24 @@
   "checked": "2026-11-23",
   "tried_recently": true
  },
+ "unluogomoderatamentesicuro/black_box": {
+  "checked": "2026-12-02",
+  "tried_recently": true
+ },
+ "unluogomoderatamentesicuro/dream-observer": {
+  "checked": "2026-12-02",
+  "tried_recently": true
+ },
  "unluogomoderatamentesicuro/ermo": {
   "checked": "2026-11-23",
   "tried_recently": true
  },
  "unluogomoderatamentesicuro/jetvox": {
   "checked": "2026-11-21",
+  "tried_recently": true
+ },
+ "unluogomoderatamentesicuro/lost_frequencies_archive": {
+  "checked": "2026-12-02",
   "tried_recently": true
  },
  "unluogomoderatamentesicuro/magnetic_field": {
@@ -2143,8 +2155,16 @@
   "checked": "2026-11-23",
   "tried_recently": true
  },
+ "unluogomoderatamentesicuro/room404": {
+  "checked": "2026-12-02",
+  "tried_recently": true
+ },
  "unluogomoderatamentesicuro/tapeworks": {
   "checked": "2026-11-21",
+  "tried_recently": true
+ },
+ "unluogomoderatamentesicuro/the_last_weather_station": {
+  "checked": "2026-12-02",
   "tried_recently": true
  },
  "unluogomoderatamentesicuro/tralascia": {
