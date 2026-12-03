@@ -1339,9 +1339,29 @@
   "checked": "2026-07-11",
   "tried_recently": false
  },
+ "pinktentacle/cham": {
+  "checked": "2026-12-03",
+  "tried_recently": true
+ },
  "pinktentacle/fireflies": {
   "checked": "2026-11-28",
   "tried_recently": false
+ },
+ "pinktentacle/howl": {
+  "checked": "2026-12-03",
+  "tried_recently": true
+ },
+ "pinktentacle/kebyar": {
+  "checked": "2026-12-03",
+  "tried_recently": true
+ },
+ "pinktentacle/luthier": {
+  "checked": "2026-12-03",
+  "tried_recently": true
+ },
+ "pinktentacle/mani": {
+  "checked": "2026-12-03",
+  "tried_recently": true
  },
  "pinktentacle/mycelium": {
   "checked": "2026-11-28",
@@ -1366,6 +1386,10 @@
  "pinktentacle/remous": {
   "checked": "2026-11-25",
   "tried_recently": false
+ },
+ "pinktentacle/shingle": {
+  "checked": "2026-12-03",
+  "tried_recently": true
  },
  "puyoma/spre": {
   "checked": "2026-07-17",
@@ -2032,8 +2056,8 @@
   "tried_recently": false
  },
  "synthi/mftarc": {
-  "checked": "2026-11-30",
-  "tried_recently": false
+  "checked": "2026-12-03",
+  "tried_recently": true
  },
  "synthi/ncoco": {
   "checked": "2026-11-16",
