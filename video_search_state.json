@@ -80,8 +80,8 @@
   "tried_recently": false
  },
  "alejo-end/four": {
-  "checked": "2026-12-02",
-  "tried_recently": false
+  "checked": "2026-12-04",
+  "tried_recently": true
  },
  "ambalek/autumn": {
   "checked": "2026-11-30",
@@ -500,8 +500,8 @@
   "tried_recently": false
  },
  "etburke/roomplay": {
-  "checked": "2026-07-15",
-  "tried_recently": false
+  "checked": "2026-12-04",
+  "tried_recently": true
  },
  "etsuko-fm/eterna": {
   "checked": "2026-12-02",
@@ -992,12 +992,20 @@
   "tried_recently": false
  },
  "mattbx/grey-area": {
-  "checked": "2026-11-29",
-  "tried_recently": false
+  "checked": "2026-12-04",
+  "tried_recently": true
+ },
+ "mattbx/prime_drift": {
+  "checked": "2026-12-04",
+  "tried_recently": true
  },
  "mattbx/rotere": {
   "checked": "2026-11-30",
   "tried_recently": false
+ },
+ "mattbx/space": {
+  "checked": "2026-12-04",
+  "tried_recently": true
  },
  "mattholamieux/matts_kinesis": {
   "checked": "2026-11-30",
