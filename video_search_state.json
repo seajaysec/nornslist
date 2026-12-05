@@ -31,6 +31,10 @@
   "checked": "2026-11-09",
   "tried_recently": false
  },
+ "abhayadana/chorder": {
+  "checked": "2026-12-05",
+  "tried_recently": true
+ },
  "acadmyn/lagom": {
   "checked": "2026-11-28",
   "tried_recently": false
@@ -376,8 +380,8 @@
   "tried_recently": false
  },
  "danielrigler/grains": {
-  "checked": "2026-11-30",
-  "tried_recently": false
+  "checked": "2026-12-05",
+  "tried_recently": true
  },
  "danielrigler/hands": {
   "checked": "2026-11-23",
@@ -992,7 +996,7 @@
   "tried_recently": false
  },
  "mattbx/grey-area": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "tried_recently": true
  },
  "mattbx/prime_drift": {
@@ -1349,6 +1353,10 @@
  },
  "pinktentacle/cham": {
   "checked": "2026-12-03",
+  "tried_recently": true
+ },
+ "pinktentacle/elsewhere": {
+  "checked": "2026-12-05",
   "tried_recently": true
  },
  "pinktentacle/fireflies": {
