@@ -887,6 +887,10 @@
   "checked": "2026-11-09",
   "tried_recently": false
  },
+ "liamelliot/orographynorns": {
+  "checked": "2026-12-07",
+  "tried_recently": true
+ },
  "linusschrab/initenere": {
   "checked": "2026-10-12",
   "tried_recently": false
@@ -996,7 +1000,7 @@
   "tried_recently": false
  },
  "mattbx/grey-area": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-07",
   "tried_recently": true
  },
  "mattbx/prime_drift": {
@@ -1987,6 +1991,10 @@
   "checked": "2026-11-16",
   "tried_recently": false
  },
+ "spike-the-percussionist/pandemonoizium": {
+  "checked": "2026-12-07",
+  "tried_recently": true
+ },
  "stvnrlly/subharmoniclone": {
   "checked": "2026-11-09",
   "tried_recently": false
@@ -2222,6 +2230,14 @@
  "vehka/awake_fx": {
   "checked": "2026-11-23",
   "tried_recently": false
+ },
+ "vehka/enc-lab": {
+  "checked": "2026-12-07",
+  "tried_recently": true
+ },
+ "vehka/fates-norns": {
+  "checked": "2026-12-07",
+  "tried_recently": true
  },
  "vehka/modhousekeeper": {
   "checked": "2026-11-17",
