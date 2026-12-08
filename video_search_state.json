@@ -1355,8 +1355,16 @@
   "checked": "2026-07-11",
   "tried_recently": false
  },
+ "pinktentacle/atom": {
+  "checked": "2026-12-08",
+  "tried_recently": true
+ },
  "pinktentacle/cham": {
   "checked": "2026-12-03",
+  "tried_recently": true
+ },
+ "pinktentacle/cockatoo": {
+  "checked": "2026-12-08",
   "tried_recently": true
  },
  "pinktentacle/elsewhere": {
@@ -1381,6 +1389,10 @@
  },
  "pinktentacle/mani": {
   "checked": "2026-12-03",
+  "tried_recently": true
+ },
+ "pinktentacle/membrane": {
+  "checked": "2026-12-08",
   "tried_recently": true
  },
  "pinktentacle/mycelium": {
@@ -1510,6 +1522,10 @@
  "sarweiler/zellen": {
   "checked": "2026-11-09",
   "tried_recently": false
+ },
+ "sasha-ilatovskii/greipr": {
+  "checked": "2026-12-08",
+  "tried_recently": true
  },
  "sasha-ilatovskii/oscgard": {
   "checked": "2026-10-14",
