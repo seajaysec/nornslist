@@ -1000,7 +1000,7 @@
   "tried_recently": false
  },
  "mattbx/grey-area": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "tried_recently": true
  },
  "mattbx/prime_drift": {
@@ -1296,8 +1296,8 @@
   "tried_recently": false
  },
  "om-i-god/lifestrings": {
-  "checked": "2026-11-16",
-  "tried_recently": false
+  "checked": "2026-12-10",
+  "tried_recently": true
  },
  "om-i-god/synth-quest": {
   "checked": "2026-07-18",
@@ -1359,36 +1359,52 @@
   "checked": "2026-12-08",
   "tried_recently": true
  },
+ "pinktentacle/cercle": {
+  "checked": "2026-12-10",
+  "tried_recently": true
+ },
  "pinktentacle/cham": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-10",
+  "tried_recently": true
+ },
+ "pinktentacle/charpente": {
+  "checked": "2026-12-10",
   "tried_recently": true
  },
  "pinktentacle/cockatoo": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-10",
   "tried_recently": true
  },
  "pinktentacle/elsewhere": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-10",
+  "tried_recently": true
+ },
+ "pinktentacle/filet": {
+  "checked": "2026-12-10",
   "tried_recently": true
  },
  "pinktentacle/fireflies": {
   "checked": "2026-11-28",
   "tried_recently": false
  },
+ "pinktentacle/glane": {
+  "checked": "2026-12-10",
+  "tried_recently": true
+ },
  "pinktentacle/howl": {
   "checked": "2026-12-03",
   "tried_recently": true
  },
  "pinktentacle/kebyar": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-10",
   "tried_recently": true
  },
  "pinktentacle/luthier": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-10",
   "tried_recently": true
  },
  "pinktentacle/mani": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-10",
   "tried_recently": true
  },
  "pinktentacle/membrane": {
@@ -1400,12 +1416,16 @@
   "tried_recently": false
  },
  "pinktentacle/nianfo": {
-  "checked": "2026-11-25",
-  "tried_recently": false
+  "checked": "2026-12-10",
+  "tried_recently": true
  },
  "pinktentacle/no12": {
   "checked": "2026-11-25",
   "tried_recently": false
+ },
+ "pinktentacle/parole": {
+  "checked": "2026-12-10",
+  "tried_recently": true
  },
  "pinktentacle/poche": {
   "checked": "2026-12-07",
@@ -1419,8 +1439,24 @@
   "checked": "2026-12-07",
   "tried_recently": true
  },
+ "pinktentacle/repartie": {
+  "checked": "2026-12-10",
+  "tried_recently": true
+ },
  "pinktentacle/shingle": {
   "checked": "2026-12-03",
+  "tried_recently": true
+ },
+ "pinktentacle/tailleur": {
+  "checked": "2026-12-10",
+  "tried_recently": true
+ },
+ "pinktentacle/tchak": {
+  "checked": "2026-12-10",
+  "tried_recently": true
+ },
+ "pinktentacle/trio": {
+  "checked": "2026-12-10",
   "tried_recently": true
  },
  "puyoma/spre": {
@@ -1524,7 +1560,7 @@
   "tried_recently": false
  },
  "sasha-ilatovskii/greipr": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-10",
   "tried_recently": true
  },
  "sasha-ilatovskii/oscgard": {
