@@ -643,6 +643,10 @@
   "checked": "2026-10-25",
   "tried_recently": false
  },
+ "hallmar/zyxdrasil": {
+  "checked": "2026-12-12",
+  "tried_recently": true
+ },
  "hanjo-synth/mdbass": {
   "checked": "2026-11-09",
   "tried_recently": false
@@ -1000,7 +1004,7 @@
   "tried_recently": false
  },
  "mattbx/grey-area": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "mattbx/prime_drift": {
@@ -1356,31 +1360,31 @@
   "tried_recently": false
  },
  "pinktentacle/atom": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/cercle": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/cham": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/charpente": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/cockatoo": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/elsewhere": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/filet": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/fireflies": {
@@ -1388,27 +1392,27 @@
   "tried_recently": false
  },
  "pinktentacle/glane": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/howl": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/kebyar": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/luthier": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/mani": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/membrane": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/mycelium": {
@@ -1416,19 +1420,19 @@
   "tried_recently": false
  },
  "pinktentacle/nianfo": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/no12": {
-  "checked": "2026-11-25",
-  "tried_recently": false
+  "checked": "2026-12-12",
+  "tried_recently": true
  },
  "pinktentacle/parole": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/poche": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/rainforest": {
@@ -1436,27 +1440,27 @@
   "tried_recently": false
  },
  "pinktentacle/remous": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/repartie": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/shingle": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/tailleur": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/tchak": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "pinktentacle/trio": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "tried_recently": true
  },
  "puyoma/spre": {
