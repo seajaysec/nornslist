@@ -380,7 +380,7 @@
   "tried_recently": false
  },
  "danielrigler/grains": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-13",
   "tried_recently": true
  },
  "danielrigler/hands": {
@@ -644,7 +644,11 @@
   "tried_recently": false
  },
  "hallmar/zyxdrasil": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-13",
+  "tried_recently": true
+ },
+ "hallmar/zyxdrasil---linux": {
+  "checked": "2026-12-13",
   "tried_recently": true
  },
  "hanjo-synth/mdbass": {
@@ -1004,7 +1008,7 @@
   "tried_recently": false
  },
  "mattbx/grey-area": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-13",
   "tried_recently": true
  },
  "mattbx/prime_drift": {
@@ -1347,6 +1351,10 @@
   "checked": "2026-11-09",
   "tried_recently": false
  },
+ "p580c/orbital": {
+  "checked": "2026-12-13",
+  "tried_recently": true
+ },
  "pangrus/hachi": {
   "checked": "2026-11-23",
   "tried_recently": false
@@ -1564,7 +1572,7 @@
   "tried_recently": false
  },
  "sasha-ilatovskii/greipr": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-13",
   "tried_recently": true
  },
  "sasha-ilatovskii/oscgard": {
