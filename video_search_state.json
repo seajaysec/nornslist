@@ -263,6 +263,10 @@
   "checked": "2026-10-20",
   "tried_recently": false
  },
+ "cassiel/endpoints": {
+  "checked": "2026-12-16",
+  "tried_recently": true
+ },
  "catfact/clockcut": {
   "checked": "2026-11-30",
   "tried_recently": false
