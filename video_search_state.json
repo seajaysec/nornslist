@@ -604,7 +604,7 @@
   "tried_recently": false
  },
  "giovannilami/shoal": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-17",
   "tried_recently": true
  },
  "giovannilami/shoal-norns": {
@@ -1481,6 +1481,10 @@
  },
  "pinktentacle/shingle": {
   "checked": "2026-12-16",
+  "tried_recently": true
+ },
+ "pinktentacle/squelch": {
+  "checked": "2026-12-17",
   "tried_recently": true
  },
  "pinktentacle/tailleur": {
