@@ -264,7 +264,7 @@
   "tried_recently": false
  },
  "cassiel/endpoints": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "catfact/clockcut": {
@@ -384,7 +384,7 @@
   "tried_recently": false
  },
  "danielrigler/grains": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "danielrigler/hands": {
@@ -612,8 +612,20 @@
   "tried_recently": false
  },
  "glassgarden/fx_miugens": {
-  "checked": "2026-11-14",
-  "tried_recently": false
+  "checked": "2026-12-18",
+  "tried_recently": true
+ },
+ "glassgarden/harold": {
+  "checked": "2026-12-18",
+  "tried_recently": true
+ },
+ "glassgarden/householder": {
+  "checked": "2026-12-18",
+  "tried_recently": true
+ },
+ "glassgarden/longevity": {
+  "checked": "2026-12-18",
+  "tried_recently": true
  },
  "glassgarden/norns-mi-ugens": {
   "checked": "2026-11-11",
@@ -624,16 +636,20 @@
   "tried_recently": false
  },
  "glassgarden/shallows": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "glassgarden/temper": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "glassgarden/terrarium": {
   "checked": "2026-11-11",
   "tried_recently": false
+ },
+ "glassgarden/wilco": {
+  "checked": "2026-12-18",
+  "tried_recently": true
  },
  "groundforms/agnes": {
   "checked": "2026-11-30",
@@ -656,7 +672,7 @@
   "tried_recently": false
  },
  "hallmar/zyxdrasil": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "hallmar/zyxdrasil---linux": {
@@ -1392,31 +1408,35 @@
   "tried_recently": false
  },
  "pinktentacle/atom": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/cercle": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/cham": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/charpente": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/cockatoo": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
+  "tried_recently": true
+ },
+ "pinktentacle/drap": {
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/elsewhere": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/filet": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/fireflies": {
@@ -1424,27 +1444,35 @@
   "tried_recently": false
  },
  "pinktentacle/glane": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/howl": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/kebyar": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/luthier": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/mani": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/membrane": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
+  "tried_recently": true
+ },
+ "pinktentacle/metier": {
+  "checked": "2026-12-18",
+  "tried_recently": true
+ },
+ "pinktentacle/mutants": {
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/mycelium": {
@@ -1452,19 +1480,19 @@
   "tried_recently": false
  },
  "pinktentacle/nianfo": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/no12": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/parole": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/poche": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/rainforest": {
@@ -1472,15 +1500,15 @@
   "tried_recently": false
  },
  "pinktentacle/remous": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/repartie": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/shingle": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/squelch": {
@@ -1488,15 +1516,15 @@
   "tried_recently": true
  },
  "pinktentacle/tailleur": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/tchak": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "pinktentacle/trio": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "puyoma/spre": {
@@ -1600,7 +1628,7 @@
   "tried_recently": false
  },
  "sasha-ilatovskii/greipr": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "sasha-ilatovskii/oscgard": {
@@ -2084,11 +2112,15 @@
   "tried_recently": false
  },
  "spike-the-percussionist/pandemonoizium": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "stvnrlly/subharmoniclone": {
   "checked": "2026-12-15",
+  "tried_recently": true
+ },
+ "subvertnormality/mosaic-development": {
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "sumik-svg/ambient_organism": {
@@ -2240,7 +2272,7 @@
   "tried_recently": false
  },
  "tsgplus100/norns-": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "tuesdaynightmachines/nmmelodymagic": {
@@ -2436,7 +2468,7 @@
   "tried_recently": false
  },
  "williamthazard/schicksalslied_2": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-18",
   "tried_recently": true
  },
  "williamthazard/scryingstone": {
