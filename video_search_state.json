@@ -1116,7 +1116,7 @@
   "tried_recently": true
  },
  "minimalresonancefold/mutr": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "tried_recently": true
  },
  "moncalamari/airclkr": {
@@ -2272,7 +2272,7 @@
   "tried_recently": false
  },
  "tsgplus100/norns-": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "tried_recently": true
  },
  "tuesdaynightmachines/nmmelodymagic": {
@@ -2365,6 +2365,10 @@
  },
  "vehka/fates-norns": {
   "checked": "2026-12-07",
+  "tried_recently": true
+ },
+ "vehka/fx_tapedeck": {
+  "checked": "2026-12-19",
   "tried_recently": true
  },
  "vehka/modhousekeeper": {
