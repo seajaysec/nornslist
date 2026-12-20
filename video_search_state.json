@@ -264,7 +264,7 @@
   "tried_recently": false
  },
  "cassiel/endpoints": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-20",
   "tried_recently": true
  },
  "catfact/clockcut": {
@@ -672,7 +672,7 @@
   "tried_recently": false
  },
  "hallmar/zyxdrasil": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-20",
   "tried_recently": true
  },
  "hallmar/zyxdrasil---linux": {
@@ -1628,7 +1628,7 @@
   "tried_recently": false
  },
  "sasha-ilatovskii/greipr": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-20",
   "tried_recently": true
  },
  "sasha-ilatovskii/oscgard": {
