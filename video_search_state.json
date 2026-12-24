@@ -268,7 +268,7 @@
   "tried_recently": false
  },
  "cassiel/endpoints": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-24",
   "tried_recently": true
  },
  "catfact/clockcut": {
@@ -388,7 +388,7 @@
   "tried_recently": false
  },
  "danielrigler/grains": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-24",
   "tried_recently": true
  },
  "danielrigler/hands": {
@@ -883,6 +883,10 @@
   "checked": "2026-12-15",
   "tried_recently": true
  },
+ "kallegnohm/noodles": {
+  "checked": "2026-12-24",
+  "tried_recently": true
+ },
  "katspaugh/krill-clouds": {
   "checked": "2026-09-23",
   "tried_recently": false
@@ -1132,7 +1136,7 @@
   "tried_recently": true
  },
  "minimalresonancefold/mutr": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-24",
   "tried_recently": true
  },
  "moncalamari/airclkr": {
@@ -1644,7 +1648,7 @@
   "tried_recently": false
  },
  "sasha-ilatovskii/greipr": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-24",
   "tried_recently": true
  },
  "sasha-ilatovskii/oscgard": {
