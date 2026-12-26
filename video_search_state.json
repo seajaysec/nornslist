@@ -87,6 +87,10 @@
   "checked": "2026-12-23",
   "tried_recently": true
  },
+ "aktsom/kollektiv": {
+  "checked": "2026-12-26",
+  "tried_recently": true
+ },
  "alejo-end/four": {
   "checked": "2026-12-06",
   "tried_recently": true
@@ -2252,7 +2256,7 @@
   "tried_recently": true
  },
  "synthi/ncoco": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-26",
   "tried_recently": true
  },
  "synthi/norns-dirac": {
