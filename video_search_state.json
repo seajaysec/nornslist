@@ -395,6 +395,10 @@
   "checked": "2026-09-05",
   "tried_recently": false
  },
+ "danielrigler/barclaude": {
+  "checked": "2027-01-01",
+  "tried_recently": true
+ },
  "danielrigler/grains": {
   "checked": "2026-12-28",
   "tried_recently": true
@@ -608,7 +612,7 @@
   "tried_recently": false
  },
  "giovannilami/anima": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "tried_recently": true
  },
  "giovannilami/nb_synthy": {
@@ -636,7 +640,7 @@
   "tried_recently": true
  },
  "glassgarden/householder": {
-  "checked": "2026-12-29",
+  "checked": "2027-01-01",
   "tried_recently": true
  },
  "glassgarden/longevity": {
