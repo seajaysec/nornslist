@@ -88,8 +88,8 @@
   "tried_recently": false
  },
  "aktsom/kollektiv": {
-  "checked": "2026-12-30",
-  "tried_recently": false
+  "checked": "2027-01-02",
+  "tried_recently": true
  },
  "alejo-end/four": {
   "checked": "2026-12-30",
@@ -696,8 +696,8 @@
   "tried_recently": false
  },
  "hallmar/zyxdrasil": {
-  "checked": "2026-12-31",
-  "tried_recently": false
+  "checked": "2027-01-02",
+  "tried_recently": true
  },
  "hallmar/zyxdrasil---linux": {
   "checked": "2026-12-13",
@@ -1440,8 +1440,8 @@
   "tried_recently": false
  },
  "p580c/orbital": {
-  "checked": "2026-12-29",
-  "tried_recently": false
+  "checked": "2027-01-02",
+  "tried_recently": true
  },
  "pangrus/hachi": {
   "checked": "2026-12-28",
